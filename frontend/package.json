@@ -59,7 +59,7 @@
     "gulp-eslint-new": "1.9.1",
     "happy-dom": "15.10.2",
     "madge": "8.0.0",
-    "magic-string": "0.30.17",
+    "magic-string": "1.4.5",
     "normalize.css": "8.0.1",
     "oxlint": "1.1.0",
     "postcss": "8.4.31",
